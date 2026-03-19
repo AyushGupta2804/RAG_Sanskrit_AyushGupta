@@ -1,0 +1,6 @@
+# Sanskrit RAG System — Compatible with Python 3.8
+sentence-transformers==2.2.2
+faiss-cpu==1.7.4
+numpy==1.24.4
+tqdm==4.66.4
+huggingface-hub==0.16.4
